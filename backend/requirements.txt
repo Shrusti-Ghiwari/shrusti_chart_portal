@@ -1,0 +1,8 @@
+Django>=4.2
+djangorestframework
+psycopg2-binary
+python-dotenv
+openai
+requests
+numpy
+faiss-cpu  # optional; if installation fails remove or replace with in-memory search

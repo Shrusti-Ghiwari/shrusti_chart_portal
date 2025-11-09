@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Trip to Japan",
+    "participants": [
+      "user"
+    ],
+    "messages": [
+      {
+        "sender": "user",
+        "content": "I want to plan a 7-day trip to Japan focusing on Tokyo and Kyoto."
+      },
+      {
+        "sender": "ai",
+        "content": "Great! Day 1: Tokyo - arrive and explore Shinjuku."
+      }
+    ]
+  }
+]
